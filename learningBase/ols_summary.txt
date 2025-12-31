@@ -1,0 +1,104 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                  price   R-squared:                       0.072
+Model:                            OLS   Adj. R-squared:                  0.065
+Method:                 Least Squares   F-statistic:                     9.584
+Date:                Wed, 31 Dec 2025   Prob (F-statistic):          1.70e-102
+Time:                        03:06:30   Log-Likelihood:                -67549.
+No. Observations:                9432   AIC:                         1.353e+05
+Df Residuals:                    9355   BIC:                         1.358e+05
+Df Model:                          76                                         
+Covariance Type:            nonrobust                                         
+==============================================================================================================================
+                                                                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------
+const                                                        128.2681     68.792      1.865      0.062      -6.580     263.116
+minimum_nights                                             -1465.8670    128.275    -11.428      0.000   -1717.314   -1214.420
+number_of_reviews                                            114.7339     55.610      2.063      0.039       5.727     223.741
+reviews_per_month                                           -144.8992    157.960     -0.917      0.359    -454.536     164.737
+calculated_host_listings_count                                53.2055     18.295      2.908      0.004      17.344      89.067
+availability_365                                              58.0394     10.938      5.306      0.000      36.598      79.481
+room_type_Hotel room                                         -25.2207     49.884     -0.506      0.613    -123.005      72.564
+room_type_Private room                                      -112.7301      7.808    -14.438      0.000    -128.035     -97.425
+room_type_Shared room                                       -160.2908     37.405     -4.285      0.000    -233.614     -86.968
+neighbourhood_Can Peguera                                    -25.9030    320.671     -0.081      0.936    -654.488     602.682
+neighbourhood_Canyelles                                       29.2993    320.628      0.091      0.927    -599.202     657.801
+neighbourhood_Ciutat Meridiana                                32.3395    320.665      0.101      0.920    -596.234     660.913
+neighbourhood_Diagonal Mar i el Front Marítim del Poblenou   141.8272     76.435      1.856      0.064      -8.001     291.656
+neighbourhood_Horta                                            5.3952    130.191      0.041      0.967    -249.807     260.597
+neighbourhood_Hostafrancs                                     45.8320     74.445      0.616      0.538    -100.096     191.760
+neighbourhood_Montbau                                        -14.1033    231.808     -0.061      0.951    -468.497     440.290
+neighbourhood_Navas                                          307.9886     88.572      3.477      0.001     134.369     481.608
+neighbourhood_Pedralbes                                       72.0908    105.909      0.681      0.496    -135.515     279.696
+neighbourhood_Porta                                           12.3123    116.618      0.106      0.916    -216.285     240.909
+neighbourhood_Provençals del Poblenou                         19.4898     83.161      0.234      0.815    -143.525     182.504
+neighbourhood_Sant Andreu                                      5.9035     85.237      0.069      0.945    -161.179     172.986
+neighbourhood_Sant Antoni                                     69.5067     69.699      0.997      0.319     -67.118     206.131
+neighbourhood_Sant Genís dels Agudells                       -48.2217    193.400     -0.249      0.803    -427.328     330.885
+neighbourhood_Sant Gervasi - Galvany                          45.4157     71.539      0.635      0.526     -94.817     185.648
+neighbourhood_Sant Gervasi - la Bonanova                      26.8398     83.752      0.320      0.749    -137.332     191.012
+neighbourhood_Sant Martí de Provençals                         5.4928     85.628      0.064      0.949    -162.357     173.342
+neighbourhood_Sant Pere, Santa Caterina i la Ribera           37.0860     69.586      0.533      0.594     -99.318     173.490
+neighbourhood_Sants                                           40.9172     71.900      0.569      0.569    -100.022     181.856
+neighbourhood_Sants - Badal                                  159.7601     75.036      2.129      0.033      12.674     306.846
+neighbourhood_Sarrià                                          50.5196     85.748      0.589      0.556    -117.565     218.604
+neighbourhood_Torre Baró                                    2.586e-13   3.29e-13      0.787      0.432   -3.86e-13    9.03e-13
+neighbourhood_Vallcarca i els Penitents                       83.0477     86.460      0.961      0.337     -86.433     252.529
+neighbourhood_Vallvidrera, el Tibidabo i les Planes           59.1176    105.919      0.558      0.577    -148.506     266.741
+neighbourhood_Verdun                                          -7.6756    136.790     -0.056      0.955    -275.813     260.462
+neighbourhood_Vilapicina i la Torre Llobeta                    3.2430     91.941      0.035      0.972    -176.982     183.468
+neighbourhood_el Baix Guinardó                                39.9154     78.087      0.511      0.609    -113.151     192.982
+neighbourhood_el Barri Gòtic                                  56.4055     69.614      0.810      0.418     -80.053     192.864
+neighbourhood_el Besòs i el Maresme                          245.0421     80.592      3.041      0.002      87.064     403.020
+neighbourhood_el Bon Pastor                                   24.4635    155.895      0.157      0.875    -281.124     330.051
+neighbourhood_el Camp d'en Grassot i Gràcia Nova              29.8239     72.775      0.410      0.682    -112.830     172.478
+neighbourhood_el Camp de l'Arpa del Clot                      33.1625     72.743      0.456      0.648    -109.429     175.754
+neighbourhood_el Carmel                                        2.9487     81.996      0.036      0.971    -157.781     163.679
+neighbourhood_el Clot                                          9.4704     83.730      0.113      0.910    -154.658     173.599
+neighbourhood_el Coll                                        641.0055    103.988      6.164      0.000     437.167     844.844
+neighbourhood_el Congrés i els Indians                         5.2382     96.693      0.054      0.957    -184.300     194.777
+neighbourhood_el Fort Pienc                                   59.8125     71.221      0.840      0.401     -79.796     199.421
+neighbourhood_el Guinardó                                     21.4905     80.367      0.267      0.789    -136.045     179.026
+neighbourhood_el Parc i la Llacuna del Poblenou               64.2773     74.291      0.865      0.387     -81.348     209.903
+neighbourhood_el Poble Sec                                    65.4306     69.915      0.936      0.349     -71.618     202.479
+neighbourhood_el Poblenou                                    101.9692     71.031      1.436      0.151     -37.267     241.206
+neighbourhood_el Putxet i el Farró                            20.8312     74.925      0.278      0.781    -126.038     167.700
+neighbourhood_el Raval                                        47.7764     69.362      0.689      0.491     -88.188     183.740
+neighbourhood_el Turó de la Peira                              2.8185    102.280      0.028      0.978    -197.672     203.309
+neighbourhood_l'Antiga Esquerra de l'Eixample                 64.0892     69.806      0.918      0.359     -72.746     200.925
+neighbourhood_la Barceloneta                                   1.2058     71.309      0.017      0.987    -138.575     140.987
+neighbourhood_la Bordeta                                      31.2099     83.440      0.374      0.708    -132.351     194.771
+neighbourhood_la Clota                                       136.5849    231.886      0.589      0.556    -317.963     591.132
+neighbourhood_la Dreta de l'Eixample                         124.2666     68.954      1.802      0.072     -10.899     259.432
+neighbourhood_la Font d'en Fargues                           208.9424    130.171      1.605      0.108     -46.221     464.106
+neighbourhood_la Font de la Guatlla                          185.5600     79.629      2.330      0.020      29.469     341.651
+neighbourhood_la Guineueta                                    14.6838    170.916      0.086      0.932    -320.349     349.716
+neighbourhood_la Marina de Port                               27.6821     95.685      0.289      0.772    -159.881     215.246
+neighbourhood_la Marina del Prat Vermell                      24.1313    155.902      0.155      0.877    -281.471     329.734
+neighbourhood_la Maternitat i Sant Ramon                      14.5974     85.182      0.171      0.864    -152.378     181.573
+neighbourhood_la Nova Esquerra de l'Eixample                  73.7182     70.368      1.048      0.295     -64.218     211.655
+neighbourhood_la Prosperitat                                  -8.8723    113.443     -0.078      0.938    -231.245     213.501
+neighbourhood_la Sagrada Família                              57.5238     69.579      0.827      0.408     -78.865     193.913
+neighbourhood_la Sagrera                                      -6.2656     88.021     -0.071      0.943    -178.805     166.274
+neighbourhood_la Salut                                        35.6155     93.613      0.380      0.704    -147.886     219.117
+neighbourhood_la Teixonera                                     7.2119    116.608      0.062      0.951    -221.365     235.789
+neighbourhood_la Trinitat Nova                             -7.699e-14   1.78e-13     -0.433      0.665   -4.26e-13    2.72e-13
+neighbourhood_la Trinitat Vella                               -5.6948    145.036     -0.039      0.969    -289.998     278.608
+neighbourhood_la Vall d'Hebron                                 7.9804    170.924      0.047      0.963    -327.068     343.029
+neighbourhood_la Verneda i la Pau                             14.9359     99.206      0.151      0.880    -179.530     209.402
+neighbourhood_la Vila Olímpica del Poblenou                  112.6876     76.791      1.467      0.142     -37.839     263.214
+neighbourhood_la Vila de Gràcia                               41.4811     69.671      0.595      0.552     -95.088     178.051
+neighbourhood_les Corts                                       53.4844     73.148      0.731      0.465     -89.901     196.870
+neighbourhood_les Roquetes                                    36.4929    145.093      0.252      0.801    -247.921     320.907
+neighbourhood_les Tres Torres                                 25.6176     91.920      0.279      0.780    -154.565     205.800
+==============================================================================
+Omnibus:                    21043.614   Durbin-Watson:                   2.012
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):        125659304.276
+Skew:                          20.870   Prob(JB):                         0.00
+Kurtosis:                     566.916   Cond. No.                     1.24e+16
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The smallest eigenvalue is 9.42e-29. This might indicate that there are
+strong multicollinearity problems or that the design matrix is singular.
