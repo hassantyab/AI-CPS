@@ -1,0 +1,14 @@
+services:
+  knowledgeBase:
+    image: knowledgebase_airbnb_price_berlin
+    volumes:
+      - ai_system:/tmp/knowledgeBase
+
+  codeBase:
+    image: codebase_airbnb_price_berlin
+    volumes:
+      - ai_system:/tmp/knowledgeBase
+    command: ["python", "/tmp/codeBase/predict_ann.py"]
+
+volumes:
+  ai_system:
